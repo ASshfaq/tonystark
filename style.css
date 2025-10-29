@@ -1,0 +1,174 @@
+/* General setup */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #1a0b1e;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  position: absolute;
+  width: 100%;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 22px;
+  color: #fff;
+  letter-spacing: 6px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #ccc;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #ff2f6e;
+}
+
+.menu {
+  font-size: 24px;
+  cursor: pointer;
+  color: #fff;
+  display: none;
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 0 60px;
+  background: linear-gradient(90deg, rgba(0,0,0,0.8) 30%, rgba(0,0,0,0.3) 100%), url('https://static1.srcdn.com/wordpress/wp-content/uploads/2025/02/my-favorite-squid-game-season-3-theory-is-darker-than-anything-the-show-has-done-so-far.jpg') center/cover no-repeat;
+}
+
+.content {
+  z-index: 2;
+  max-width: 600px;
+  animation: fadeIn 1.5s ease forwards;
+}
+
+.title {
+  font-size: 80px;
+  letter-spacing: 4px;
+  line-height: 1;
+  font-weight: 700;
+}
+
+.title span {
+  color: #ff2f6e;
+  transition: color 0.3s ease;
+}
+
+.title:hover span {
+  color: #ff6e9e;
+}
+
+p {
+  margin: 20px 0;
+  font-size: 16px;
+  color: #bbb;
+}
+
+/* Button */
+.play-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 28px;
+  background: #ff2f6e;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+}
+
+.play-btn:hover {
+  background: #ff6e9e;
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #ff2f6e;
+}
+
+/* Episodes */
+.episodes {
+  margin-top: 40px;
+  font-size: 14px;
+  color: #999;
+}
+
+.episodes span {
+  color: #ff2f6e;
+  font-weight: bold;
+}
+
+/* Image Overlay and Guard */
+.guard-img {
+  position: absolute;
+  right: 80px;
+  bottom: 0;
+  width: 420px;
+  animation: float 4s ease-in-out infinite;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, #1a0b1e 0%, transparent 60%);
+}
+
+/* Footer */
+footer {
+  position: absolute;
+  bottom: 20px;
+  left: 60px;
+}
+
+.socials a {
+  color: #aaa;
+  margin-right: 20px;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.socials a:hover {
+  color: #ff2f6e;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .menu { display: block; }
+  nav ul { display: none; }
+  .guard-img { width: 280px; right: 30px; }
+  .title { font-size: 50px; }
+}
